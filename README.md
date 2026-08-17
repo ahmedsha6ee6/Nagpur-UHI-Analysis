@@ -31,6 +31,3 @@ To prepare the raw satellite imagery for Deep Learning, the following preprocess
 Due to GitHub's file size limitations, the final processed 102 `.tif` files (amounting to several gigabytes) are not hosted in this repository. 
 *   To generate the data yourself, run the JavaScript files located in the `data_scripts/` folder in the [Google Earth Engine Code Editor](https://code.earthengine.google.com/).
 
-## 👥 Team
-*   **[Your Name]** - Data Engineering & Preprocessing
-*   **[Teammate Names]** - [Their Roles]
